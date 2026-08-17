@@ -1,0 +1,6 @@
+{
+  "name": "The Aster",
+  "description": "High-Performance Automotive Atelier & Limited Fleet Collection",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
